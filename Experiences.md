@@ -1,10 +1,18 @@
 ## Machine to Be Another
 
+https://vimeo.com/84150219
+https://vimeo.com/89556173
+
 ## Door into the Dark
+
+https://vimeo.com/97591942
+https://vimeo.com/99124674
+https://www.youtube.com/watch?v=_v8kdiu4Eng
 
 ## Temping
 
 https://www.youtube.com/watch?v=CfqRdNZL95A
+https://www.youtube.com/watch?v=YSKzvNzz63Q
 
 ## Mouvement de l'air
 
