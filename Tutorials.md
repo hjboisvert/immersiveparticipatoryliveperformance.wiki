@@ -12,6 +12,10 @@ https://support.troikatronix.com/support/solutions/folders/13000005117
 
 https://www.youtube.com/user/troikatronix/videos?view=0&sort=da&flow=grid
 
+## Field
+
+http://openendedgroup.com/field/StandardLibrary.html
+
 ## QLab
 https://figure53.com/docs/qlab/v3/general/getting-started/
 
@@ -21,3 +25,11 @@ https://puredata.info/docs
 ## Unity
 
 https://unity3d.com/learn/tutorials?_ga=1.70542419.294187649.1474591501
+
+## Maya
+
+https://www.youtube.com/mayahowtos
+
+## Affectiva
+
+https://knowledge.affectiva.com/docs/getting-started-with-the-emotion-sdk-for-ios-macos
