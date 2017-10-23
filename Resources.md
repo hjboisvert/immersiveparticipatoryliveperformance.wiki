@@ -26,3 +26,12 @@
 
 ## Hardware
 
+- XTH Sense (https://www.xth.io/)
+
+- Kinects 
+
+- Oculus Rift 
+
+- Google DayDream
+
+- GoPros
