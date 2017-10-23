@@ -17,11 +17,11 @@ This 2-day lab will examine the role the body plays in social change processes. 
 
 To give students an introduction to:
 
-– the field of live multi-media performance and how they can harness for social change
+– the field of live, multi-media performance and how it can be harnessed for social change
 
-– live performance processes & collaboration strategies between people with different skills and backgrounds
+– live performance processes & collaborative strategies between people with different skills and backgrounds
 
-– diverse design & development processes across various technology platforms and media touchpoints
+– diverse design & development methods across various technology platforms and media touch points
 
 ## Learning Outcomes:
 
@@ -29,7 +29,7 @@ By the end of the course students will be able to:
 
 – learn correct terminology for technical and design aspects of the field
 
-– incorporate a live and participatory performance into their projects
+– incorporate live and participatory performance into their artistic practice
 
 – explore different methods of interdisciplinary collaboration in order to function as part of a team
 
@@ -46,7 +46,7 @@ performance experience.
 
 – Flash drive & other portable drives or DropBox account to back up files
 
-– Readings (will be supplied for you as downloadable PDFs or links)
+– Supplemental Readings (will be supplied for you as downloadable PDFs or links)
 
 – Sketch Book
 
@@ -57,7 +57,6 @@ performance experience.
 – PureData  (https://puredata.info/)
 
 – Processing (https://processing.org/) 
-
 
 – Isadora (https://troikatronix.com/)
 
@@ -112,9 +111,9 @@ Agency & Embodiment - Noland
 
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at Hunter College and is punishable by penalties, including failing grades, suspension, and expulsion. 
 
-## Week One  - THE BODY
+## Week One  - THE BODY (Bringing Movement into Movement Building)
 
-10:30-11:30 – Context Setting & The Field 
+10:00-11:30 – Context Setting & The Field 
 
 11:30-12:30 – Conceptualization Exercise, Pitch & Team Formation
 
@@ -130,7 +129,7 @@ LUNCH
 
 HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.
 
-## Week Two – THE TECH = Designing Performer-Driven Networked Systems 
+## Week Two – THE TECH (Developing Performer-Driven Networked Systems) 
 
 10:30-11:30 – Tools Demo & Experimentation
 
