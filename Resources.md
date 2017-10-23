@@ -2,12 +2,12 @@
 
 - PureData  (https://puredata.info/)
 
-– Processing (https://processing.org/) 
+- Processing (https://processing.org/) 
 
-– Isadora (https://troikatronix.com/)
+- Isadora (https://troikatronix.com/)
 
-– Mad Mapper (http://madmapper.com/)
+- Mad Mapper (http://madmapper.com/)
 
-– QLab (https://figure53.com/qlab/)
+- QLab (https://figure53.com/qlab/)
 
-– TouchDesigner (https://www.derivative.ca/)
+- TouchDesigner (https://www.derivative.ca/)
