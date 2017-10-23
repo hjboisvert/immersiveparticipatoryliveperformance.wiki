@@ -50,7 +50,8 @@ https://www.youtube.com/watch?v=Sya5iwSX_AU
 
 https://vimeo.com/227151702
 
-## AI
+## Sight Machine
+
 https://www.wired.com/video/2017/04/the-unsettling-performance-that-showed-the-world-through-ai-s-eyes/
 
 ## The Nest
@@ -59,7 +60,9 @@ https://www.theverge.com/2017/5/21/15670368/escape-room-the-nest-disney-imaginee
 
 https://noproscenium.com/playback-the-past-the-nest-review-834b47a2e6d
 
-## Bonus: Check Out the Haunted House at City Tech.
+## Bonus: Check Out the Haunted Hotel at City Tech - Running through October 31st.
+
+https://www.citytechtheatreworks.org/gravesendinn/
 
 
 
