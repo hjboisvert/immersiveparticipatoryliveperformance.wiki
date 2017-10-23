@@ -1,9 +1,13 @@
 ## IMA – Immersive & Participatory Live Performance 
 
 Saturdays, October 28th + November 4th 10:30am-5:30 pm, HN544
+
 Professor: Heidi Boisvert
+
 Email: HJBoisvert@citytech.cuny.edu
+
 Office Hours: By Appointment
+
 Office Location: TBD
 
 ## Course Description:
