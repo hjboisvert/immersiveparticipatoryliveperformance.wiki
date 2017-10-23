@@ -42,7 +42,13 @@ http://hamletvr.org/methodofthemadness?tag=Video
 
 ## Draw Me Close
 
+https://www.youtube.com/watch?v=XrpUvRSb2E0
+
+https://www.youtube.com/watch?v=Sya5iwSX_AU
+
 ## Riot
+
+https://vimeo.com/227151702
 
 ## AI
 https://www.wired.com/video/2017/04/the-unsettling-performance-that-showed-the-world-through-ai-s-eyes/
