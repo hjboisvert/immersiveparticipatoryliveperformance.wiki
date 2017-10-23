@@ -21,9 +21,16 @@ https://www.youtube.com/watch?v=YSKzvNzz63Q
 ## Mouvement de l'air
 
 https://vimeo.com/145201272
+
 https://www.youtube.com/watch?v=gL2PJ7dD_LE
 
 ## Sherlock Holmes & the Internet of Things
+
+https://vimeo.com/159240761
+
+https://vimeo.com/154616265
+
+https://www.youtube.com/watch?v=Ss2jHXjqQhc
 
 ## Hamlet VR
 
