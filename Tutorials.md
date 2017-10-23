@@ -33,3 +33,7 @@ https://www.youtube.com/mayahowtos
 ## Affectiva
 
 https://knowledge.affectiva.com/docs/getting-started-with-the-emotion-sdk-for-ios-macos
+
+## SketchUp
+
+https://www.sketchup.com/learn/videos/826
