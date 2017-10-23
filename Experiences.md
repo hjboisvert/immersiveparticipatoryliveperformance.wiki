@@ -34,6 +34,12 @@ https://www.youtube.com/watch?v=Ss2jHXjqQhc
 
 ## Hamlet VR
 
+https://vimeo.com/181584949
+
+https://vimeo.com/179789454
+
+http://hamletvr.org/methodofthemadness?tag=Video
+
 ## Draw Me Close
 
 ## Riot
