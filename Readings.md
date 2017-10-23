@@ -1,16 +1,36 @@
-Markus Montola, Stenros, J. & Waern A. on Expanding Social & Virtual Spaces & Escape Room & Immersive Theatre Examples
 
-Birringer, Johannes. Performance, Technology & Science
-https://www.amazon.com/Performance-Technology-Science-Johannes-Birringer/dp/1555540791
-https://www.amazon.com/Media-Performance-Along-Border-Books/dp/0801858526
+Benford, Steve & Gabriella Giannachi. Performing Mixed Reality. Cambridge, MA: MIT Press, 2011.
 
-Leigh Foster, Susan. Choreographing Empathy
+Birringer, Johannes. Performance, Technology and Science. New York: PAJ
+Publications, 2008.
+
+Hayles, N. Katherine. How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics. Chicago and London: The University of Chicago Press, 1999.
+
+Leigh Foster, Susan. Choreographing Empathy: Kinesthesia in Performance. New York: Routledge, 2011.
+
+Markus Montola, Stenros, J. & Waern A. Pervasive Games: Experiences on the Boundary of Life and Play. Burlington: Elsevier, 2009.
+
+Kozel, Susan. Closer: Performance, Technologies, Phenomenology. Cambridge, MA: MIT Press,
+2007.
+
+Kwastek, Katja. Aesthetics of Interaction in Digital Art. Cambridge, MA: MIT Press,
+2013.
+
+Massumi, Brian. Parables for the Virtual: Movement, Affect, Sensation. Durham and
+London: Duke University Press, 2002.
+
+In Immersed in Technology: Art and Virtual Environments, edited by Mary Ann Moser.
+Cambridge and London: MIT Press, 1996.
+
+Munster, Anne. Materializing New Media: Embodiment in Information Aesthetics. Lebanon, NH: Dartmouth University Press, 2006.
+
+Noland, Carrie. Agency & Embodiment: Performance, Gestures/Producing Culture. Cambridge, Ma: Harvard University Press, 2009.
+
+Penny, Simon. “Desire for Virtual Space. The Technological Imaginary in 1990s
+Media Art.” Space and Desire Anthology, edited by Thea Brezjek. Zurich:
+ZHDK, 2011.
 
 Salter, Chris. Entangled: Technology and the Transformation of Performance.
+Cambridge: MIT Press, 2010.
 
-Kozel, Susan. Closer: Performance, Technologies, Phenomenologies.
-https://www.amazon.com/Entangled-Technology-Transformation-Performance-Press/dp/0262195887
-
-https://www.bloomsbury.com/us/performance-on-the-edge-9780826478801/
-
-Katherine T. Hayles, How We Became Post-Human
+Shilling, Chris. The Body and Social Theory. London: Sage Publications, 1993.
