@@ -57,9 +57,6 @@ Leigh Foster, Susan. Choreographing Empathy
 Salter, Chris. Entangled: Technology and the Transformation of Performance.
 
 Kozel, Susan. Closer: Performance, Technologies, Phenomenologies.
-https://www.amazon.com/Entangled-Technology-Transformation-Performance-Press/dp/0262195887
-
-https://www.bloomsbury.com/us/performance-on-the-edge-9780826478801/
 
 Katherine T. Hayles, How We Became Post-Human
 
@@ -74,7 +71,7 @@ Agency & Embodiment - Noland
 ## Academic Integrity Policy:
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at Hunter College and is punishable by penalties, including failing grades, suspension, and expulsion. 
 
-## Week One  - THE BODY  = Bringing Movement into Movement Building
+## Week One  - THE BODY
 
 10:30-11:30 – Context Setting & The Field 
 
@@ -92,7 +89,8 @@ LUNCH
 
 HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.
 
-##Week Two – THE TECH = Designing Performer-Driven Networked Systems 
+## Week Two – THE TECH = Designing Performer-Driven Networked Systems 
+
 10:30-11:30 – Tools Demo & Experimentation
 
 11:30-12:30 – Integrating Interaction & Participation
