@@ -13,3 +13,16 @@
 - QLab (https://figure53.com/qlab/)
 
 - TouchDesigner (https://www.derivative.ca/)
+
+- Field (http://openendedgroup.com/field/)
+
+- Unity (https://www.unity.com/)
+
+- Maya (https://www.maya.com/)
+
+- Faceware (http://facewaretech.com/)
+
+- Affectiva (https://www.affectiva.com/)
+
+## Hardware
+
