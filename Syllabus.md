@@ -150,9 +150,9 @@ LUNCH
 
 1:00-4:00 – Co-Creation Strategies & Rapid Prototyping Session
 
-4:00-5:00 – Pitches & Feedback
+4:00-4:30 – Petcha Kucha Presentations & Feedback
 
-5-5:30 – Developing Design Document, World Building Document & Script
+4:30-5:30 – Developing Design Document, World Building Document & Script
 
 [HW: SEND DESIGN DOCUMENTS, LIST OF ASSETS & SCRIPT by NOVEMBER 3rd EOD.]
 
