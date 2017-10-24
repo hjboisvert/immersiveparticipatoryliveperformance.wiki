@@ -1,4 +1,4 @@
-## IMA – Immersive & Participatory Live Performance 
+## IMA 78325 – Immersive & Participatory Live Performance 
 
 Saturdays, October 28th + November 4th 10:30am-5:30 pm, HN544 (and Black Box)
 
@@ -69,8 +69,6 @@ performance experience
 – TouchDesigner (https://www.derivative.ca/)
 
 – Field (http://openendedgroup.com/field/)
-
-– Scrivener (https://www.literatureandlatte.com/scrivener.php)
 
 – Unity (https://www.unity.com/)
 
