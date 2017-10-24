@@ -138,7 +138,7 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week One  - THE BODY (Bringing Movement into Movement Building)
 
-10:30-11:00 – EyeOpeners & Introductions
+10:30-11:00 – EyeOpeners & Introductions 
 
 11:00-11:30 - From Interactivity & Immersion to Embodiment
 
@@ -162,15 +162,13 @@ LUNCH
 
 11:30-12:00 – Defining Inputs & Outputs (Tech Rider)
 
-12:00-12:30 - 
+12:00-12:30 - Environmental Design
 
 LUNCH
 
-1:00-3:00 – Content Generation (Assets, Choreographic )
+1:00-3:00 – Content Generation (Assets, Choreographic)
 
-3:00-4:00 – Coding Integrated Media Systems
-
-4:00-4:30 - Rehearsing
+3:00-5:00 – Integrated Media Systems Development & Testing
 
 4:30-5:30 – Final In-Progress Performances (10-15 minutes)
 
