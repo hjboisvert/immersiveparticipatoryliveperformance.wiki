@@ -66,6 +66,8 @@ performance experience
 
 – TouchDesigner (https://www.derivative.ca/)
 
+– Scrivener (https://www.literatureandlatte.com/scrivener.php)
+
 ## Tutorials:
 
 https://www.derivative.ca/Education/BestWorkshopVideos088/
@@ -142,9 +144,9 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 LUNCH
 
-1:00-3:00 –Co-Creation Strategies & Rapid Prototyping Session
+1:00-4:00 –Co-Creation Strategies & Rapid Prototyping Session
 
-3:00-4:00 – Defining Inputs & Outputs
+4:00-5:00 – Defining Inputs & Outputs
 
 4:00-5:00 – Content Generation
 
@@ -152,11 +154,11 @@ LUNCH
 
 HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.
 
-## Week Two – THE TECH (Developing Performer-Driven Networked Systems) 
+## Week Two – THE MACHINE (Developing Performer-Driven Networked Systems) 
 
-10:30-11:30 – Tools Demo & Experimentation
+10:00-11:00 – Tools Demo & Experimentation
 
-11:30-12:30 – Integrating Interaction & Participation
+11:00-12:30 – Integrating Interaction & Participation
 
 LUNCH
 
@@ -164,6 +166,6 @@ LUNCH
 
 3:00-5:00 – Rehearsing
 
-5-5:30 – Final In-Progress Performances 
+5-6:00 – Final In-Progress Performances 
 
 HW: FINALIZE DOCUMENTATION OF PROCESS VIA GITHUB by NOVEMBER 9th EOD
