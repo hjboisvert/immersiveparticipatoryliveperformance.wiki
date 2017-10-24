@@ -1,6 +1,6 @@
 ## IMA – Immersive & Participatory Live Performance 
 
-Saturdays, October 28th + November 4th 10:30am-5:30 pm, HN544
+Saturdays, October 28th + November 4th 10:30am-5:30 pm, HN544 (and Black Box)
 
 Professor: Heidi Boisvert
 
