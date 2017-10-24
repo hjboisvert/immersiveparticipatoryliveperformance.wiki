@@ -168,7 +168,7 @@ LUNCH
 
 1:00-3:00 – Content Generation (Assets, Choreographic)
 
-3:00-5:00 – Integrated Media Systems Development & Testing
+3:00-4:30 – Integrated Media Systems Development & Testing
 
 4:30-5:30 – Final In-Progress Performances (10-15 minutes)
 
