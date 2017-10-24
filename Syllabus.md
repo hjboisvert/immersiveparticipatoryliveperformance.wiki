@@ -48,6 +48,8 @@ performance experience
 
 – Supplemental Readings
 
+– Software Tutorials
+
 – Sketch Book
 
 ## Relevant Software:
