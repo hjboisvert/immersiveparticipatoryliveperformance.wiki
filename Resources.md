@@ -24,6 +24,11 @@
 
 - Affectiva (https://www.affectiva.com/)
 
+- Scrivener (https://www.literatureandlatte.com/scrivener.php)
+
+- Creately (https://creately.com/)
+
+
 ## Hardware
 
 - XTH Sense (https://www.xth.io/)
