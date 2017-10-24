@@ -3,6 +3,10 @@
 
 [Design Document](https://)
 
-[World Building](https://)
+[World Building Document](https://)
 
-[Script](https://)
+[Script Sample](https://)
+
+[Inputs & Outputs](https://)
+
+[Tech Rider Sample] (https://)
