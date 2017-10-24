@@ -66,21 +66,21 @@ performance experience
 
 – TouchDesigner (https://www.derivative.ca/)
 
-- Field (http://openendedgroup.com/field/)
+– Field (http://openendedgroup.com/field/)
 
 – Scrivener (https://www.literatureandlatte.com/scrivener.php)
 
-- Unity (https://www.unity.com/)
+– Unity (https://www.unity.com/)
 
-- Maya (https://www.maya.com/)
+– Maya (https://www.maya.com/)
 
-- Faceware (http://facewaretech.com/)
+– Faceware (http://facewaretech.com/)
 
-- Affectiva (https://www.affectiva.com/)
+– Affectiva (https://www.affectiva.com/)
 
-- Scrivener (https://www.literatureandlatte.com/scrivener.php)
+– Scrivener (https://www.literatureandlatte.com/scrivener.php)
 
-- Creately (https://creately.com/)
+– Creately (https://creately.com/)
 
 ## Recommended Reading List:
 
@@ -138,18 +138,15 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week One  - THE BODY (Bringing Movement into Movement Building)
 
-Sensing
 10:30-11:00 – Context Setting
 
 11:00-11:30 - The History of Performance & Technology 
 
-Visioning
 11:30-12:30 – Conceptualization Exercise, Pitch & Team Formation
 
 LUNCH
 
-Visioning
-1:00-4:00 –Co-Creation Strategies & Rapid Prototyping Session
+1:00-4:00 – Co-Creation Strategies & Rapid Prototyping Session
 
 4:00-5:00 – In Progress Presentations & Feedback
 
