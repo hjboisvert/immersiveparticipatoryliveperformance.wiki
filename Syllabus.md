@@ -82,20 +82,6 @@ performance experience
 
 - Creately (https://creately.com/)
 
-## Tutorials:
-
-https://www.derivative.ca/Education/BestWorkshopVideos088/
-
-http://madmapper.com/tutorials/
-
-https://cycling74.com/tutorials/page/1
-
-https://support.troikatronix.com/support/solutions/folders/13000005117
-
-https://figure53.com/docs/qlab/v3/general/getting-started/
-
-https://puredata.info/docs
-
 ## Recommended Reading List:
 
 Benford, Steve & Gabriella Giannachi. Performing Mixed Reality. Cambridge, MA: MIT Press, 2011.
@@ -152,34 +138,39 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week One  - THE BODY (Bringing Movement into Movement Building)
 
-10:00-11:30 – Context Setting & The Field 
+Sensing
+10:30-11:00 – Context Setting
 
+11:00-11:30 - The History of Performance & Technology 
+
+Visioning
 11:30-12:30 – Conceptualization Exercise, Pitch & Team Formation
 
 LUNCH
 
+Visioning
 1:00-4:00 –Co-Creation Strategies & Rapid Prototyping Session
 
-4:00-5:00 – Defining Inputs & Outputs
+4:00-5:00 – In Progress Presentations & Feedback
 
-4:00-5:00 – Content Generation
+5-5:30 – Developing Design, World Building Documents & Scripts
 
-5-5:30 – In Progress Presentations & Feedback
-
-HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.
+[HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.]
 
 ## Week Two – THE MACHINE (Developing Performer-Driven Networked Systems) 
 
-10:00-11:00 – Tools Demo & Experimentation
+10:30-11:30 – Tools Demo & Experimentation
 
-11:00-12:30 – Integrating Interaction & Participation
+11:30-12:30 – Defining Inputs & Outputs
 
 LUNCH
 
-1:00-3:00 – Asset, Script &/or Choreographic Development
+1:00-3:00 – Content Generation (Asset, Script &/or Choreographic Development)
 
-3:00-5:00 – Rehearsing
+3:00-4:00 – Integrating Interaction & Participation
 
-5-6:00 – Final In-Progress Performances 
+4:00-4:30 - Rehearsing
 
-HW: FINALIZE DOCUMENTATION OF PROCESS VIA GITHUB by NOVEMBER 9th EOD
+4:30-5:30 – Final In-Progress Performances (10-15 minutes)
+
+[HW: FINALIZE DOCUMENTATION OF PROCESS VIA GITHUB by NOVEMBER 9th EOD]
