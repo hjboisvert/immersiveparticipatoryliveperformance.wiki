@@ -29,16 +29,16 @@ By the end of the course students will be able to:
 
 – learn correct terminology for technical and design aspects of the field
 
-– incorporate live and participatory performance into their artistic practice
+– incorporate immersive and participatory live performance into their artistic practice
 
-– explore different methods of interdisciplinary collaboration in order to function as part of a team
+– explore different interdisciplinary methods of collaboration in order to function as part of a team
 
 – understand and employ different modalities of design and production and integrate those modalities into a live 
-performance experience.
+performance experience
 
-– clearly communicate ideas using contemporary methods and critique work of their peers
+– clearly communicate ideas using contemporary methods and critique the work of their peers
 
-– discuss the evolving technologies and innovative approaches used by professionals 
+– discuss the evolving technologies and innovative approaches used by professionals in the field of live performance 
 
 ## Course Materials:
 
@@ -46,7 +46,7 @@ performance experience.
 
 – Flash drive & other portable drives or DropBox account to back up files
 
-– Supplemental Readings (will be supplied for you as downloadable PDFs or links)
+– Supplemental Readings
 
 – Sketch Book
 
@@ -124,7 +124,9 @@ Shilling, Chris. The Body and Social Theory. London: Sage Publications, 1993.
 
 – 20% design
 
-– 50% final execution
+– 40% final execution
+
+– 10% documentation
 
 – 10% participation & attendance
 
