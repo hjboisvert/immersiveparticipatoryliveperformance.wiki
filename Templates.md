@@ -9,4 +9,4 @@
 
 [Inputs & Outputs](https://)
 
-[Tech Rider Sample] (https://)
+[Tech Rider Sample](https://)
