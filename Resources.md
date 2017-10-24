@@ -35,6 +35,8 @@
 
 - Kinects 
 
+- iBeacons (https://developer.apple.com/ibeacon/)
+
 - Oculus Rift 
 
 - Google DayDream
