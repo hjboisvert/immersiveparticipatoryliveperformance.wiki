@@ -66,7 +66,21 @@ performance experience
 
 – TouchDesigner (https://www.derivative.ca/)
 
+- Field (http://openendedgroup.com/field/)
+
 – Scrivener (https://www.literatureandlatte.com/scrivener.php)
+
+- Unity (https://www.unity.com/)
+
+- Maya (https://www.maya.com/)
+
+- Faceware (http://facewaretech.com/)
+
+- Affectiva (https://www.affectiva.com/)
+
+- Scrivener (https://www.literatureandlatte.com/scrivener.php)
+
+- Creately (https://creately.com/)
 
 ## Tutorials:
 
