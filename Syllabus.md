@@ -154,7 +154,7 @@ LUNCH
 
 5-5:30 – Developing Design Document, World Building Document & Script
 
-[HW: SEND DESIGN DOCUMENTS, LIST OF ASSETS & SCRIPT by NOVEMBER 2nd EOD.]
+[HW: SEND DESIGN DOCUMENTS, LIST OF ASSETS & SCRIPT by NOVEMBER 3rd EOD.]
 
 ## Week Two – THE MACHINE (Developing Performer-Driven Networked Systems) 
 
@@ -172,4 +172,4 @@ LUNCH
 
 4:30-5:30 – Final In-Progress Performances (10-15 minutes)
 
-[HW: FINALIZE DOCUMENTATION OF PROCESS VIA GITHUB by NOVEMBER 9th EOD]
+[HW: FINALIZE DOCUMENTATION OF PROCESS VIA GITHUB by NOVEMBER 12th EOD]
