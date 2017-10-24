@@ -138,33 +138,37 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week One  - THE BODY (Bringing Movement into Movement Building)
 
-10:30-11:00 – Context Setting
+10:30-11:00 – EyeOpeners & Introductions
 
-11:00-11:30 - The History of Performance & Technology 
+11:00-11:30 - From Interactivity & Immersion to Embodiment
 
-11:30-12:30 – Conceptualization Exercise, Pitch & Team Formation
+11:30-12:00 – The History of Performance & Technology
+
+12:00-12:30 - Defining Terms & De-Construction of Case Studies 
 
 LUNCH
 
 1:00-4:00 – Co-Creation Strategies & Rapid Prototyping Session
 
-4:00-5:00 – In Progress Presentations & Feedback
+4:00-5:00 – Pitches & Feedback
 
-5-5:30 – Developing Design, World Building Documents & Scripts
+5-5:30 – Developing Design Document, World Building Document & Script
 
-[HW: SEND SCRIPT & LIST OF ASSETS by NOVEMBER 2nd EOD.]
+[HW: SEND DESIGN DOCUMENTS, LIST OF ASSETS & SCRIPT by NOVEMBER 2nd EOD.]
 
 ## Week Two – THE MACHINE (Developing Performer-Driven Networked Systems) 
 
 10:30-11:30 – Tools Demo & Experimentation
 
-11:30-12:30 – Defining Inputs & Outputs
+11:30-12:00 – Defining Inputs & Outputs (Tech Rider)
+
+12:00-12:30 - 
 
 LUNCH
 
-1:00-3:00 – Content Generation (Asset, Script &/or Choreographic Development)
+1:00-3:00 – Content Generation (Assets, Choreographic )
 
-3:00-4:00 – Integrating Interaction & Participation
+3:00-4:00 – Coding Integrated Media Systems
 
 4:00-4:30 - Rehearsing
 
