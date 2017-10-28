@@ -1,8 +1,8 @@
 This is the repo for the Immersive & Participatory Live Performance class. All general resources (i.e. links, syllabus, tutorials, coding basics & libraries et al) can be found here.
 
-## Getting Started with Git & Markdown Formatting
+## Getting Started with GitHub for Project Documentation
 
-Setting Up GitHub Repo: [How To] (https://guides.github.com/activities/hello-world/#intro)
+Setting Up Your Repo: [How To] (https://guides.github.com/activities/hello-world/#intro)
 
 [Creating Wiki] (https://github.com/zevenrodriguez/mtec/wiki/Using-the-wiki) 
 
