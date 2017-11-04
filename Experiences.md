@@ -68,4 +68,6 @@ https://www.citytechtheatreworks.org/gravesendinn/
 
 https://get-lauren.com/
 
+http://observer.com/2017/09/lauren-mccarthy-amazon-alexa-google-home/
+
 
