@@ -11,4 +11,4 @@
 
 [Tech Rider Sample - [radical] signs of life](https://drive.google.com/file/d/0Bww4Mq2ypKEXV2t1TERLcW1YQ0E/view?usp=sharing)
 
-[Tech Ride Sample - Temping](https://drive.google.com/file/d/0Bww4Mq2ypKEXZ3F3Wmc2X2g2MkU/view?usp=sharing)
+[Tech Rider Sample - Temping](https://drive.google.com/file/d/0Bww4Mq2ypKEXZ3F3Wmc2X2g2MkU/view?usp=sharing)
