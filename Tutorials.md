@@ -37,3 +37,5 @@ https://knowledge.affectiva.com/docs/getting-started-with-the-emotion-sdk-for-io
 ## SketchUp
 
 https://www.sketchup.com/learn/videos/826
+
+https://www.youtube.com/watch?v=AfDcW2SgINs
